@@ -1,0 +1,15 @@
+/build/
+/models/
+/cache/
+/golden_oracle/
+/reference/
+/benchmarks/datasets/
+/.rocprofv3/
+__pycache__/
+*.pyc
+*.o
+*.a
+*.tmp
+*.swp
+.DS_Store
+core.*

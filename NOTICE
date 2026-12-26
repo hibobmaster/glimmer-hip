@@ -1,0 +1,37 @@
+glimmer-hip
+Copyright 2026 hibobmaster
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-Party Attributions
+------------------------
+
+1. Meta Muse-Glimmer-1.5
+   - Original Muse-Glimmer-1.5-30B and DFlash-2 assistant model architectures,
+     BF16 weights, chat template, and reference inference semantics are by
+     Meta Superintelligence Labs:
+     https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
+   - Compatible quantized FITQ 1.0 checkpoints distributed separately:
+     - Main (3.80 bpw, including embedded 50-layer ViT-G/14 int8row vision tower):
+       https://huggingface.co/bobmaster/Muse-Glimmer-1.5-30B-FITQ-3.80bpw-16GB
+     - Drafter (DFlash-2 t4):
+       https://huggingface.co/bobmaster/Muse-Glimmer-1.5-30B-DFlash2-FITQ
+
+2. FITQ (Fewest-Instruction Trellis Quantization)
+   - Copyright 2026 Morrowmake (https://github.com/Morrowmake/fitq).
+   - FITQ codebooks, quantization methods, and reference software are licensed
+     under the Apache License, Version 2.0.
+   - The FITQ 1.0 binary format specification (FORMAT.md) and conformance test
+     vectors are separately licensed by Morrowmake under CC BY 4.0:
+     https://creativecommons.org/licenses/by/4.0/
+   - Per upstream FITQ NOTICE, encoder register-spill reductions, batched
+     two-sided LDLQ vectorizations, and packed MXFP4 GPU-LUT dequantization
+     patterns incorporate Apache-2.0 contributions adapted from mattbelli
+     (https://github.com/mattbelli/ds41-flash-3x80gb).
+
+3. Runtime System Libraries
+   - AMD ROCm stack: HIP, hipBLASLt, rocPRIM, and optional rocJPEG
+     (hardware-accelerated JPEG decode).
+   - zlib (DEFLATE/PNG decompression).
+   - libwebp / libwebpdecoder (WebP decompression).
+   - Optional libnettle (hardware-accelerated SHA-256).
