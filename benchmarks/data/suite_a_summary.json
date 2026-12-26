@@ -1,0 +1,257 @@
+{
+  "static_vram_gib": {
+    "main_weights": 12.0805,
+    "main_workspace": 0.0508,
+    "drafter_weights": 1.2438,
+    "drafter_cache_ws": 0.0438,
+    "vision_permanent": 0.0
+  },
+  "vram_modes": [
+    {
+      "mode": "q8@256K (Pure VRAM)",
+      "kv_vram_gib": 1.8075,
+      "kv_host_gib": 0.0,
+      "total_gpu_gib": 15.4824,
+      "host_rss_gib": 0.3962
+    },
+    {
+      "mode": "q4@512K (Pure VRAM)",
+      "kv_vram_gib": 1.9091,
+      "kv_host_gib": 0.0,
+      "total_gpu_gib": 15.584,
+      "host_rss_gib": 0.3962
+    },
+    {
+      "mode": "q4-tiered@1M (384K VRAM + 664K Pinned)",
+      "kv_vram_gib": 1.452,
+      "kv_host_gib": 2.2852,
+      "total_gpu_gib": 15.127,
+      "host_rss_gib": 2.6814
+    }
+  ],
+  "prefill": [
+    {
+      "prompt_tokens": 2048,
+      "kv_mode": "q8@256K",
+      "latency_ms": 1035.5,
+      "prefill_tok_s": 1977.7,
+      "source": "glimmer-bench"
+    },
+    {
+      "prompt_tokens": 8192,
+      "kv_mode": "q8@256K",
+      "latency_ms": 4344.6,
+      "prefill_tok_s": 1885.5,
+      "source": "glimmer-bench"
+    },
+    {
+      "prompt_tokens": 32768,
+      "kv_mode": "q8@256K",
+      "latency_ms": 19624.7,
+      "prefill_tok_s": 1669.7,
+      "source": "glimmer-bench"
+    },
+    {
+      "prompt_tokens": 131072,
+      "kv_mode": "q8@256K",
+      "latency_ms": 107994.3,
+      "prefill_tok_s": 1213.7,
+      "source": "glimmer-bench"
+    },
+    {
+      "prompt_tokens": 260000,
+      "kv_mode": "q8@256K",
+      "latency_ms": 291400.0,
+      "prefill_tok_s": 892.2,
+      "source": "niah-final"
+    },
+    {
+      "prompt_tokens": 520000,
+      "kv_mode": "q4@512K",
+      "latency_ms": 888100.0,
+      "prefill_tok_s": 585.6,
+      "source": "niah-final"
+    },
+    {
+      "prompt_tokens": 1044000,
+      "kv_mode": "q4-tiered@1M",
+      "latency_ms": 3102100.0,
+      "prefill_tok_s": 336.5,
+      "source": "niah-final"
+    }
+  ],
+  "decode": [
+    {
+      "domain": "Coding (C++20 LRU Cache)",
+      "sampling": "greedy_T0",
+      "ar_tok_s": 33.46,
+      "ar_bw_pct": 67.8,
+      "dflash2_tok_s": 55.19,
+      "speedup": 1.65,
+      "tau": 2.65,
+      "step_s": 20.85,
+      "diff": 0,
+      "tokens": 512
+    },
+    {
+      "domain": "Math (Olympiad Number Theory)",
+      "sampling": "greedy_T0",
+      "ar_tok_s": 33.47,
+      "ar_bw_pct": 67.8,
+      "dflash2_tok_s": 126.45,
+      "speedup": 3.78,
+      "tau": 6.08,
+      "step_s": 20.79,
+      "diff": 0,
+      "tokens": 512
+    },
+    {
+      "domain": "Science (Quantum & Thermo)",
+      "sampling": "greedy_T0",
+      "ar_tok_s": 33.47,
+      "ar_bw_pct": 67.8,
+      "dflash2_tok_s": 62.53,
+      "speedup": 1.87,
+      "tau": 3.01,
+      "step_s": 20.8,
+      "diff": 0,
+      "tokens": 512
+    },
+    {
+      "domain": "Structured JSON / Tool Plan",
+      "sampling": "greedy_T0",
+      "ar_tok_s": 33.46,
+      "ar_bw_pct": 67.8,
+      "dflash2_tok_s": 58.98,
+      "speedup": 1.76,
+      "tau": 2.84,
+      "step_s": 20.78,
+      "diff": 0,
+      "tokens": 512
+    },
+    {
+      "domain": "Technical Prose / Systems",
+      "sampling": "greedy_T0",
+      "ar_tok_s": 33.46,
+      "ar_bw_pct": 67.8,
+      "dflash2_tok_s": 47.62,
+      "speedup": 1.42,
+      "tau": 2.29,
+      "step_s": 20.78,
+      "diff": 0,
+      "tokens": 512
+    },
+    {
+      "domain": "Coding (C++20 LRU Cache)",
+      "sampling": "sampled_T1",
+      "ar_tok_s": 33.46,
+      "ar_bw_pct": "",
+      "dflash2_tok_s": 52.25,
+      "speedup": 1.56,
+      "tau": 2.57,
+      "step_s": 20.35,
+      "diff": "",
+      "tokens": 512
+    },
+    {
+      "domain": "Math (Olympiad Number Theory)",
+      "sampling": "sampled_T1",
+      "ar_tok_s": 33.47,
+      "ar_bw_pct": "",
+      "dflash2_tok_s": 115.78,
+      "speedup": 3.46,
+      "tau": 5.74,
+      "step_s": 20.17,
+      "diff": "",
+      "tokens": 512
+    },
+    {
+      "domain": "Science (Quantum & Thermo)",
+      "sampling": "sampled_T1",
+      "ar_tok_s": 33.47,
+      "ar_bw_pct": "",
+      "dflash2_tok_s": 58.76,
+      "speedup": 1.76,
+      "tau": 2.89,
+      "step_s": 20.35,
+      "diff": "",
+      "tokens": 512
+    },
+    {
+      "domain": "Structured JSON / Tool Plan",
+      "sampling": "sampled_T1",
+      "ar_tok_s": 33.46,
+      "ar_bw_pct": "",
+      "dflash2_tok_s": 65.75,
+      "speedup": 1.96,
+      "tau": 3.23,
+      "step_s": 20.33,
+      "diff": "",
+      "tokens": 512
+    },
+    {
+      "domain": "Technical Prose / Systems",
+      "sampling": "sampled_T1",
+      "ar_tok_s": 33.46,
+      "ar_bw_pct": "",
+      "dflash2_tok_s": 47.98,
+      "speedup": 1.43,
+      "tau": 2.35,
+      "step_s": 20.37,
+      "diff": "",
+      "tokens": 512
+    }
+  ],
+  "vision": [
+    {
+      "resolution": "256x256",
+      "num_patches": 324,
+      "num_image_tokens": 81,
+      "preprocess_ms": 1.15,
+      "total_ms": 225.72,
+      "compute_ms": 225.56,
+      "cache_hit_ms": 0.0,
+      "transient_vram_mib": 73.6,
+      "peak_gpu_gib": 15.6094,
+      "idle_gpu_gib": 15.4824,
+      "double_buffered": true
+    },
+    {
+      "resolution": "1024x1024",
+      "num_patches": 5184,
+      "num_image_tokens": 1296,
+      "preprocess_ms": 27.08,
+      "total_ms": 1943.78,
+      "compute_ms": 1940.68,
+      "cache_hit_ms": 0.0,
+      "transient_vram_mib": 117.2,
+      "peak_gpu_gib": 15.6523,
+      "idle_gpu_gib": 15.4824,
+      "double_buffered": true
+    },
+    {
+      "resolution": "2048x1536",
+      "num_patches": 16060,
+      "num_image_tokens": 4015,
+      "preprocess_ms": 89.16,
+      "total_ms": 14617.32,
+      "compute_ms": 14613.55,
+      "cache_hit_ms": 0.0,
+      "transient_vram_mib": 179.5,
+      "peak_gpu_gib": 15.7129,
+      "idle_gpu_gib": 15.4824,
+      "double_buffered": false
+    }
+  ],
+  "quant_fidelity_overall": {
+    "kl_mean": 0.02338447403408833,
+    "rev_kl_mean": 0.02373913035588136,
+    "top1_match": 0.964563459531972,
+    "top5_match": 0.9980287673274706,
+    "ppl_orig": 3.146062893296104,
+    "ppl_quant": 3.1645890600177036,
+    "delta_ppl": 0.01852616672159968,
+    "rel_delta_ppl_pct": 0.5888682887133884,
+    "hc_flip_rate": 0.000985240244408119
+  }
+}

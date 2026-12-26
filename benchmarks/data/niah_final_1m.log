@@ -1,0 +1,7 @@
+
+=== NIAH Suite: 1M q4-tiered (mode=q4-tiered, max_ctx=1048576, vram_cap=393216, prompt_len~1044000) ===
+  [Memory] KV_VRAM=1.4520 GiB | KV_Host=2.2852 GiB | GPU_Used=15.1270 GiB | Host_RSS=2.6814 GiB
+  [Depth 10%] len=1044000 | UUID=676a1e57-3751-4031-a322-3b792db69584 | PASS | prefill=3102.0s (336.6 tok/s) | decode=68 toks (23.0 tok/s, tau=3.53) | out=[676a1e57-3751-4031-a322-3b792db69584]
+  [Depth 50%] len=1044000 | UUID=40ac4841-fe87-4915-836a-2f96f0f34ab4 | PASS | prefill=3102.1s (336.5 tok/s) | decode=74 toks (25.1 tok/s, tau=3.84) | out=[40ac4841-fe87-4915-836a-2f96f0f34ab4]
+  [Depth 90%] len=1044000 | UUID=6a811739-d680-4c20-8e79-cf7b8676b976 | PASS | prefill=3102.6s (336.5 tok/s) | decode=73 toks (26.1 tok/s, tau=4.00) | out=[6a811739-d680-4c20-8e79-cf7b8676b976]
+  => 1M q4-tiered NIAH Recall: 3 / 3 (100.0%)

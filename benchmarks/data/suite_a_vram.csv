@@ -1,0 +1,4 @@
+mode,kv_vram_gib,kv_host_gib,total_gpu_gib,host_rss_gib
+q8@256K (Pure VRAM),1.8075,0.0,15.4824,0.3962
+q4@512K (Pure VRAM),1.9091,0.0,15.584,0.3962
+q4-tiered@1M (384K VRAM + 664K Pinned),1.452,2.2852,15.127,2.6814

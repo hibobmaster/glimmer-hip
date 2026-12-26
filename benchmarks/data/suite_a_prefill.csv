@@ -1,0 +1,8 @@
+prompt_tokens,kv_mode,latency_ms,prefill_tok_s,source
+2048,q8@256K,1035.5,1977.7,glimmer-bench
+8192,q8@256K,4344.6,1885.5,glimmer-bench
+32768,q8@256K,19624.7,1669.7,glimmer-bench
+131072,q8@256K,107994.3,1213.7,glimmer-bench
+260000,q8@256K,291400.0,892.2,niah-final
+520000,q4@512K,888100.0,585.6,niah-final
+1044000,q4-tiered@1M,3102100.0,336.5,niah-final

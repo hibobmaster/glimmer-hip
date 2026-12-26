@@ -1,0 +1,4 @@
+resolution,num_patches,num_image_tokens,preprocess_ms,total_ms,compute_ms,cache_hit_ms,transient_vram_mib,peak_gpu_gib,idle_gpu_gib,double_buffered
+256x256,324,81,1.15,225.72,225.56,0.0,73.6,15.6094,15.4824,True
+1024x1024,5184,1296,27.08,1943.78,1940.68,0.0,117.2,15.6523,15.4824,True
+2048x1536,16060,4015,89.16,14617.32,14613.55,0.0,179.5,15.7129,15.4824,False

@@ -1,0 +1,62 @@
+{
+  "aime_2025": {
+    "correct": 29,
+    "total": 30,
+    "accuracy_pct": 96.67,
+    "total_completion_tokens": 227736,
+    "mean_completion_tokens": 7591.2,
+    "mean_decode_tok_s": 91.01,
+    "mean_tau": 4.969,
+    "peak_decode_tok_s": 140.32,
+    "peak_tau": 7.484,
+    "total_wall_s": 2823.3,
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 64,
+      "reasoning_effort": "xhigh",
+      "max_tokens": 32768
+    }
+  },
+  "humaneval": {
+    "base_passed": 158,
+    "plus_passed": 151,
+    "total": 164,
+    "base_pass_at_1_pct": 96.34,
+    "plus_pass_at_1_pct": 92.07,
+    "mean_completion_tokens": 1673.2,
+    "mean_decode_tok_s": 107.83,
+    "mean_tau": 5.621,
+    "total_wall_s": 3166.7,
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 64,
+      "reasoning_effort": "high",
+      "max_tokens": 8192
+    }
+  },
+  "gpqa_diamond": {
+    "correct": 175,
+    "total": 198,
+    "accuracy_pct": 88.38,
+    "by_domain": {
+      "science": {
+        "correct": 175,
+        "total": 198,
+        "accuracy_pct": 88.38
+      }
+    },
+    "mean_completion_tokens": 6655.7,
+    "mean_decode_tok_s": 78.16,
+    "mean_tau": 4.228,
+    "total_wall_s": 19957.8,
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 64,
+      "reasoning_effort": "xhigh",
+      "max_tokens": 24576
+    }
+  }
+}

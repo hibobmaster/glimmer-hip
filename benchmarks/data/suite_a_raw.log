@@ -1,0 +1,39 @@
+
+===== MODE: vram =====
+
+=== Benchmark 1: Dual-Model VRAM / Host RAM Ledger ===
+  Main Weights:    12.0805 GiB VRAM | Workspace: 0.0508 GiB VRAM
+  Drafter Weights: 1.2438 GiB VRAM | Cache/WS:  0.0438 GiB VRAM (codebooks host-mmap)
+  Vision Indexed:  yes (0.0000 GiB permanent VRAM)
+  [q8@256K (Pure VRAM)                   ] KV_VRAM=1.8075 GiB | KV_Host=0.0000 GiB | Total_GPU=15.4824 GiB | Host_RSS=0.3962 GiB
+  [q4@512K (Pure VRAM)                   ] KV_VRAM=1.9091 GiB | KV_Host=0.0000 GiB | Total_GPU=15.5840 GiB | Host_RSS=0.3962 GiB
+  [q4-tiered@1M (384K VRAM + 664K Pinned)] KV_VRAM=1.4520 GiB | KV_Host=2.2852 GiB | Total_GPU=15.1270 GiB | Host_RSS=2.6814 GiB
+
+===== MODE: prefill =====
+
+=== Benchmark 2: Prefill Throughput (q8@256K) ===
+  Prefill   2048 tok:    1035.5 ms  ( 1977.7 tok/s)
+  Prefill   8192 tok:    4344.6 ms  ( 1885.5 tok/s)
+  Prefill  32768 tok:   19624.7 ms  ( 1669.7 tok/s)
+  Prefill 131072 tok:  107994.3 ms  ( 1213.7 tok/s)
+
+===== MODE: decode =====
+
+=== Benchmark 2b: AR vs DFlash-2 Decode (5 Domains, 512 tokens) ===
+  [Coding (C++20 LRU Cache)       | T=0.0] AR= 33.46 tok/s (bw=67.8%) | DFlash-2= 55.19 tok/s (1.65x) | tau=2.65 | step/s=20.85 | diff=0/512
+  [Coding (C++20 LRU Cache)       | T=1.0] DFlash-2= 52.25 tok/s (1.56x vs AR) | tau=2.57 | step/s=20.35 | toks=512
+  [Math (Olympiad Number Theory)  | T=0.0] AR= 33.47 tok/s (bw=67.8%) | DFlash-2=126.45 tok/s (3.78x) | tau=6.08 | step/s=20.79 | diff=0/512
+  [Math (Olympiad Number Theory)  | T=1.0] DFlash-2=115.78 tok/s (3.46x vs AR) | tau=5.74 | step/s=20.17 | toks=512
+  [Science (Quantum & Thermo)     | T=0.0] AR= 33.47 tok/s (bw=67.8%) | DFlash-2= 62.53 tok/s (1.87x) | tau=3.01 | step/s=20.80 | diff=0/512
+  [Science (Quantum & Thermo)     | T=1.0] DFlash-2= 58.76 tok/s (1.76x vs AR) | tau=2.89 | step/s=20.35 | toks=512
+  [Structured JSON / Tool Plan    | T=0.0] AR= 33.46 tok/s (bw=67.8%) | DFlash-2= 58.98 tok/s (1.76x) | tau=2.84 | step/s=20.78 | diff=0/512
+  [Structured JSON / Tool Plan    | T=1.0] DFlash-2= 65.75 tok/s (1.96x vs AR) | tau=3.23 | step/s=20.33 | toks=512
+  [Technical Prose / Systems      | T=0.0] AR= 33.46 tok/s (bw=67.8%) | DFlash-2= 47.62 tok/s (1.42x) | tau=2.29 | step/s=20.78 | diff=0/512
+  [Technical Prose / Systems      | T=1.0] DFlash-2= 47.98 tok/s (1.43x vs AR) | tau=2.35 | step/s=20.37 | toks=512
+
+===== MODE: vision =====
+
+=== Benchmark 2c: Layer-Streamed ViT-G/14 Vision Latency (0 B permanent VRAM) ===
+  [256x256  ] patches= 324 | img_toks=  81 | pre_ms=  1.15 | total_ms= 225.72 | compute_ms= 225.56 | cache_hit_ms=0.000 | trans_mib= 73.6 | peak_gpu=15.6094 GiB | idle_gpu=15.4824 GiB | dbl_buf=true
+  [1024x1024] patches=5184 | img_toks=1296 | pre_ms= 27.08 | total_ms=1943.78 | compute_ms=1940.68 | cache_hit_ms=0.000 | trans_mib=117.2 | peak_gpu=15.6523 GiB | idle_gpu=15.4824 GiB | dbl_buf=true
+  [2048x1536] patches=16060 | img_toks=4015 | pre_ms= 89.16 | total_ms=14617.32 | compute_ms=14613.55 | cache_hit_ms=0.000 | trans_mib=179.5 | peak_gpu=15.7129 GiB | idle_gpu=15.4824 GiB | dbl_buf=false

@@ -1,0 +1,178 @@
+{
+  "codex": {
+    "num_llm_turns": 4,
+    "agent_turns": 4,
+    "warm_turns": 3,
+    "warm_prompt_tokens_total": 34870,
+    "warm_cached_tokens_total": 32711,
+    "warm_cache_hit_rate_pct": 93.81,
+    "steady_state_hit_rate_pct": 99.24,
+    "raw_warm_cache_hit_rate_pct": 93.81,
+    "turns": [
+      {
+        "path": "/v1/responses",
+        "prompt_tokens": 9286,
+        "cached_tokens": 0,
+        "completion_tokens": 101,
+        "hit_rate_pct": 0.0,
+        "cache_tier": "",
+        "elapsed_ms": 6358.6,
+        "status": 200
+      },
+      {
+        "path": "/v1/responses",
+        "prompt_tokens": 11367,
+        "cached_tokens": 9387,
+        "completion_tokens": 235,
+        "hit_rate_pct": 82.58,
+        "cache_tier": "",
+        "elapsed_ms": 2930.6,
+        "status": 200
+      },
+      {
+        "path": "/v1/responses",
+        "prompt_tokens": 11660,
+        "cached_tokens": 11602,
+        "completion_tokens": 62,
+        "hit_rate_pct": 99.5,
+        "cache_tier": "",
+        "elapsed_ms": 530.8,
+        "status": 200
+      },
+      {
+        "path": "/v1/responses",
+        "prompt_tokens": 11843,
+        "cached_tokens": 11722,
+        "completion_tokens": 57,
+        "hit_rate_pct": 98.98,
+        "cache_tier": "",
+        "elapsed_ms": 921.0,
+        "status": 200
+      }
+    ],
+    "harness": "codex",
+    "exit_code": 0,
+    "tests_passed": true,
+    "wall_s": 12.04,
+    "stdout_tail": "Fixed `merge_intervals` in `ledger.py` to merge touching intervals (`start <= prev_end`) and preserve the maximum end for nested intervals (`max(prev_end, end)`), and all 3 tests pass.\n",
+    "stderr_tail": ""
+  },
+  "omp": {
+    "num_llm_turns": 10,
+    "agent_turns": 4,
+    "warm_turns": 3,
+    "warm_prompt_tokens_total": 36870,
+    "warm_cached_tokens_total": 34455,
+    "warm_cache_hit_rate_pct": 93.45,
+    "steady_state_hit_rate_pct": 99.29,
+    "raw_warm_cache_hit_rate_pct": 73.59,
+    "turns": [
+      {
+        "path": "/v1/chat/completions",
+        "prompt_tokens": 166,
+        "cached_tokens": 0,
+        "completion_tokens": 32,
+        "hit_rate_pct": 0.0,
+        "cache_tier": "cold",
+        "elapsed_ms": 516.4,
+        "status": 200
+      },
+      {
+        "path": "/v1/chat/completions",
+        "prompt_tokens": 166,
+        "cached_tokens": 46,
+        "completion_tokens": 72,
+        "hit_rate_pct": 27.71,
+        "cache_tier": "tier0",
+        "elapsed_ms": 1256.5,
+        "status": 200
+      },
+      {
+        "path": "/v1/chat/completions",
+        "prompt_tokens": 166,
+        "cached_tokens": 46,
+        "completion_tokens": 26,
+        "hit_rate_pct": 27.71,
+        "cache_tier": "tier0",
+        "elapsed_ms": 1612.7,
+        "status": 200
+      },
+      {
+        "path": "/v1/chat/completions",
+        "prompt_tokens": 166,
+        "cached_tokens": 165,
+        "completion_tokens": 55,
+        "hit_rate_pct": 99.4,
+        "cache_tier": "tier0",
+        "elapsed_ms": 2224.8,
+        "status": 200
+      },
+      {
+        "path": "/v1/chat/completions",
+        "prompt_tokens": 166,
+        "cached_tokens": 46,
+        "completion_tokens": 80,
+        "hit_rate_pct": 27.71,
+        "cache_tier": "tier0",
+        "elapsed_ms": 3112.9,
+        "status": 200
+      },
+      {
+        "path": "/v1/chat/completions",
+        "prompt_tokens": 166,
+        "cached_tokens": 46,
+        "completion_tokens": 116,
+        "hit_rate_pct": 27.71,
+        "cache_tier": "tier0",
+        "elapsed_ms": 4440.5,
+        "status": 200
+      },
+      {
+        "path": "/v1/chat/completions",
+        "prompt_tokens": 9650,
+        "cached_tokens": 41,
+        "completion_tokens": 165,
+        "hit_rate_pct": 0.42,
+        "cache_tier": "tier0",
+        "elapsed_ms": 6528.3,
+        "status": 200
+      },
+      {
+        "path": "/v1/chat/completions",
+        "prompt_tokens": 12055,
+        "cached_tokens": 9815,
+        "completion_tokens": 194,
+        "hit_rate_pct": 81.42,
+        "cache_tier": "tier0",
+        "elapsed_ms": 3152.9,
+        "status": 200
+      },
+      {
+        "path": "/v1/chat/completions",
+        "prompt_tokens": 12339,
+        "cached_tokens": 12249,
+        "completion_tokens": 52,
+        "hit_rate_pct": 99.27,
+        "cache_tier": "tier0",
+        "elapsed_ms": 388.4,
+        "status": 200
+      },
+      {
+        "path": "/v1/chat/completions",
+        "prompt_tokens": 12476,
+        "cached_tokens": 12391,
+        "completion_tokens": 66,
+        "hit_rate_pct": 99.32,
+        "cache_tier": "tier0",
+        "elapsed_ms": 974.7,
+        "status": 200
+      }
+    ],
+    "harness": "omp",
+    "exit_code": 0,
+    "tests_passed": true,
+    "wall_s": 16.99,
+    "stdout_tail": "Fixed `merge_intervals` to merge touching intervals (`<=`) and preserve the larger end via `max(prev_end, end)` for nested intervals; all 3 tests in `python3 -m unittest test_ledger.py` pass.\n",
+    "stderr_tail": ""
+  }
+}

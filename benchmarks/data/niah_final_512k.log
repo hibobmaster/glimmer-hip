@@ -1,0 +1,7 @@
+
+=== NIAH Suite: 512K q4 (mode=q4, max_ctx=524288, vram_cap=0, prompt_len~520000) ===
+  [Memory] KV_VRAM=1.9091 GiB | KV_Host=0.0000 GiB | GPU_Used=15.5840 GiB | Host_RSS=0.3962 GiB
+  [Depth 10%] len=520000 | UUID=e4e0ec71-2e6a-4ed9-9bd9-633dafa8f339 | PASS | prefill=888.1s (585.6 tok/s) | decode=79 toks (45.2 tok/s, tau=4.33) | out=[e4e0ec71-2e6a-4ed9-9bd9-633dafa8f339]
+  [Depth 50%] len=520000 | UUID=4c888f69-6a92-4525-947b-e94f9e63326d | PASS | prefill=888.0s (585.6 tok/s) | decode=74 toks (42.4 tok/s, tau=4.06) | out=[4c888f69-6a92-4525-947b-e94f9e63326d]
+  [Depth 90%] len=520000 | UUID=5f622fad-5314-45d2-a085-c7704045fbaf | PASS | prefill=888.2s (585.5 tok/s) | decode=67 toks (43.1 tok/s, tau=4.12) | out=[5f622fad-5314-45d2-a085-c7704045fbaf]
+  => 512K q4 NIAH Recall: 3 / 3 (100.0%)

@@ -1,0 +1,11 @@
+domain,sampling,ar_tok_s,ar_bw_pct,dflash2_tok_s,speedup,tau,step_s,diff,tokens
+Coding (C++20 LRU Cache),greedy_T0,33.46,67.8,55.19,1.65,2.65,20.85,0,512
+Math (Olympiad Number Theory),greedy_T0,33.47,67.8,126.45,3.78,6.08,20.79,0,512
+Science (Quantum & Thermo),greedy_T0,33.47,67.8,62.53,1.87,3.01,20.8,0,512
+Structured JSON / Tool Plan,greedy_T0,33.46,67.8,58.98,1.76,2.84,20.78,0,512
+Technical Prose / Systems,greedy_T0,33.46,67.8,47.62,1.42,2.29,20.78,0,512
+Coding (C++20 LRU Cache),sampled_T1,33.46,,52.25,1.56,2.57,20.35,,512
+Math (Olympiad Number Theory),sampled_T1,33.47,,115.78,3.46,5.74,20.17,,512
+Science (Quantum & Thermo),sampled_T1,33.47,,58.76,1.76,2.89,20.35,,512
+Structured JSON / Tool Plan,sampled_T1,33.46,,65.75,1.96,3.23,20.33,,512
+Technical Prose / Systems,sampled_T1,33.46,,47.98,1.43,2.35,20.37,,512

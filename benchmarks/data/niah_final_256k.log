@@ -1,0 +1,7 @@
+
+=== NIAH Suite: 256K q8 (mode=q8, max_ctx=262144, vram_cap=0, prompt_len~260000) ===
+  [Memory] KV_VRAM=1.8075 GiB | KV_Host=0.0000 GiB | GPU_Used=15.4824 GiB | Host_RSS=0.3963 GiB
+  [Depth 10%] len=260000 | UUID=a7b0fd90-3fd7-4b74-88e6-83bcda38d34c | PASS | prefill=291.1s (893.2 tok/s) | decode=79 toks (54.2 tok/s, tau=4.11) | out=[a7b0fd90-3fd7-4b74-88e6-83bcda38d34c]
+  [Depth 50%] len=260000 | UUID=152cf4d4-7345-4bf3-8f33-c55f1898d41d | PASS | prefill=291.4s (892.2 tok/s) | decode=76 toks (52.1 tok/s, tau=3.95) | out=[152cf4d4-7345-4bf3-8f33-c55f1898d41d]
+  [Depth 90%] len=260000 | UUID=3f47e0c9-b2f9-43fe-84f3-5ee641ee1c2a | PASS | prefill=291.5s (891.9 tok/s) | decode=82 toks (56.4 tok/s, tau=4.26) | out=[3f47e0c9-b2f9-43fe-84f3-5ee641ee1c2a]
+  => 256K q8 NIAH Recall: 3 / 3 (100.0%)

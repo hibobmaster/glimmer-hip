@@ -1,0 +1,137 @@
+{
+  "source": "models/Muse-Glimmer-1.5-30B-FITQ-3.80bpw-16GB/eval_report.json",
+  "activation_route": "a8",
+  "scored_tokens": 1073440,
+  "total_valid_tokens": 1552576,
+  "rows_total": 420,
+  "passes": [
+    {
+      "name": "standard_4k",
+      "rows": 340,
+      "seq_len": 4096
+    },
+    {
+      "name": "long_16k",
+      "rows": 80,
+      "seq_len": 14595
+    }
+  ],
+  "sub_domains_count": 21,
+  "domains": [
+    {
+      "domain": "agentic",
+      "kl_mean": 0.013863163342996228,
+      "rev_kl_mean": 0.014053587769930652,
+      "top1_match": 0.9732131284473695,
+      "top5_match": 0.9987470656854415,
+      "ppl_orig": 2.0966269940813933,
+      "ppl_quant": 2.100944258494069,
+      "tokens": 69437
+    },
+    {
+      "domain": "chat",
+      "kl_mean": 0.06934382131449233,
+      "rev_kl_mean": 0.06783218347467393,
+      "top1_match": 0.9387512046111606,
+      "top5_match": 0.9920268378275179,
+      "ppl_orig": 4.2318941322895895,
+      "ppl_quant": 4.2348810969294215,
+      "tokens": 109994
+    },
+    {
+      "domain": "code",
+      "kl_mean": 0.03471084103893547,
+      "rev_kl_mean": 0.037134295860482974,
+      "top1_match": 0.9766686818476971,
+      "top5_match": 0.997604173663823,
+      "ppl_orig": 1.5482866622341394,
+      "ppl_quant": 1.547469838831149,
+      "tokens": 44661
+    },
+    {
+      "domain": "long_context",
+      "kl_mean": 0.013301345747550293,
+      "rev_kl_mean": 0.014048702441850525,
+      "top1_match": 0.9671489212673071,
+      "top5_match": 0.9992829582576037,
+      "ppl_orig": 3.4148139509222353,
+      "ppl_quant": 3.442630489462957,
+      "tokens": 662444
+    },
+    {
+      "domain": "multilingual",
+      "kl_mean": 0.08204516763554617,
+      "rev_kl_mean": 0.0805844313720128,
+      "top1_match": 0.9344720791328256,
+      "top5_match": 0.9915937174098537,
+      "ppl_orig": 5.097700809071228,
+      "ppl_quant": 5.106943991350088,
+      "tokens": 63286
+    },
+    {
+      "domain": "stem",
+      "kl_mean": 0.0027655317937590363,
+      "rev_kl_mean": 0.002787291759342168,
+      "top1_match": 0.9824653614237951,
+      "top5_match": 0.9999561999036398,
+      "ppl_orig": 1.9139733013966749,
+      "ppl_quant": 1.918223449916193,
+      "tokens": 68493
+    },
+    {
+      "domain": "structured",
+      "kl_mean": 0.01394034376915499,
+      "rev_kl_mean": 0.014328348299813954,
+      "top1_match": 0.9765986394557823,
+      "top5_match": 0.9993650793650793,
+      "ppl_orig": 2.051301460779094,
+      "ppl_quant": 2.068672727263205,
+      "tokens": 55125
+    }
+  ],
+  "teacher_noise_floor": {
+    "kl_mean": 8.798669436730787e-05,
+    "rows": 16
+  },
+  "overall": {
+    "kl_mean": 0.02338447403408833,
+    "rev_kl_mean": 0.02373913035588136,
+    "top1_match": 0.964563459531972,
+    "top5_match": 0.9980287673274706,
+    "ppl_orig": 3.146062893296104,
+    "ppl_quant": 3.1645890600177036,
+    "delta_ppl": 0.01852616672159968,
+    "rel_delta_ppl_pct": 0.5888682887133884,
+    "hc_flip_rate": 0.000985240244408119
+  },
+  "eval_report_keys": [
+    "a8_matrices",
+    "activation_route",
+    "batch_size",
+    "by_domain",
+    "by_position",
+    "by_sub_domain",
+    "device",
+    "domain_macro",
+    "dtype",
+    "elapsed_s",
+    "format",
+    "in_sample_warning",
+    "kl_mask_mode",
+    "kl_mask_summary",
+    "layers_evaluated",
+    "metrics",
+    "orig_model",
+    "per_row",
+    "preset",
+    "quant_model",
+    "score_tokens_mode",
+    "scored_tokens",
+    "teacher_noise_floor",
+    "tensors_applied",
+    "text",
+    "tokens_evaluated",
+    "total_valid_tokens",
+    "unpacked_single_doc"
+  ]
+}
